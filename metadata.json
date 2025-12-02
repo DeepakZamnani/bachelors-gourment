@@ -1,0 +1,7 @@
+{
+  "name": "Bachelor's Gourmet",
+  "description": "AI-powered recipe generator for students and bachelors with limited ingredients and equipment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
